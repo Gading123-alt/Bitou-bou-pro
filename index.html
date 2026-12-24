@@ -72,6 +72,25 @@ footer{background:#000;text-align:center;color:#aaa190;padding:56px 20px;border-
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:24px 14px;padding:14px 8px 4px}.thumb{height:118px}.body{padding:12px}.body h3{font-size:14px}.body p{display:none}.price strong{font-size:16px}.buy{padding:9px 10px;font-size:12px}.fanwrap{height:190px}}
 @media(max-width:380px){.thumb{height:104px}.body h3{font-size:13px}}
+
+/* Perbaikan keterbacaan: kartu tegak, isi full terlihat, showcase awal lebih kecil */
+.showcase{max-width:760px;margin:34px auto 4px;grid-template-columns:1fr 1fr;gap:14px}
+.shot{border-radius:22px;transform:none!important}
+.shot:nth-child(2){transform:none!important}
+.shot img{height:210px;min-height:0;object-fit:cover;object-position:top center}
+.grid{gap:22px 18px;padding:6px 0 4px}
+.card,.card:nth-child(n){transform:none!important;overflow:hidden;z-index:auto;box-shadow:0 18px 42px rgba(0,0,0,.72)}
+.card:before,.card:after{display:none!important;content:none!important}
+.card:hover,.card:focus-within,.card:active{transform:translateY(-4px)!important;z-index:2}
+.thumb{height:auto;aspect-ratio:1/1;padding:0;overflow:hidden;background:#050505}
+.thumb img,.card:nth-child(n) .thumb img{width:100%;height:100%;object-fit:contain;object-position:center;transform:none!important;border:0;border-radius:0;box-shadow:none;background:#050505}
+.card:hover .thumb img,.card:focus-within .thumb img,.card:active .thumb img{transform:none!important}
+.body{position:relative;z-index:1;background:#070707}
+.price{flex-wrap:wrap}
+@media(max-width:820px){.showcase{grid-template-columns:1fr 1fr}.shot img{min-height:0;height:170px}.grid{gap:20px 16px;padding:4px 0}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px;padding:2px 0}.thumb{height:auto}.body{padding:12px}.body p{display:block;font-size:12px}.price{gap:5px}.buy{display:block}}
+@media(max-width:560px){.showcase{max-width:430px;gap:10px;margin-top:28px}.shot{border-radius:16px}.shot img{height:132px}.hero{padding-bottom:26px}}
+@media(max-width:380px){.thumb{height:auto}.shot img{height:116px}}
 </style></head><body>
 <header><div class="logo">BITO BOU <span>DIGITAL</span></div><nav><a href="#kategori">Kategori</a><a href="#produk">Semua Produk</a><a href="#bayar">Cara Bayar</a><a class="btn cream" href="https://lynk.id/bantutokoonline" target="_blank" rel="noopener">Buka Lynk.id</a></nav></header>
 <main>
